@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="64" height="64" rx="12" fill="#050505"/>
+  <!-- Diagonal slash echoing the navbar's 45° cut -->
+  <path d="M44 0h20v20L20 64H0V44z" fill="#8a0303" opacity="0.55"/>
+  <!-- Bold "C" -->
+  <path d="M45 21.5A15 15 0 1 0 45 42.5" fill="none" stroke="#c1121f" stroke-width="9" stroke-linecap="square" filter="url(#glow)"/>
+</svg>
